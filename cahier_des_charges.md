@@ -19,7 +19,7 @@ Il est ensuite possible de consulter les données brutes, par exercices et par d
 
 ### Langages
 
-* Langage de programmation : Django(Python)
+* Django(Python)
 * JavaScript
 * SQL
 * PhpMyAdmin comme SGBD
