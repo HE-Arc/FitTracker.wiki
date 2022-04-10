@@ -19,7 +19,7 @@ Il est ensuite possible de consulter les données brutes, par exercices et par d
 
 ### Langages
 
-* Langage de programmation : Django(Python)
+* Django(Python)
 * JavaScript
 * SQL
 * PhpMyAdmin comme SGBD
@@ -31,11 +31,11 @@ Il est ensuite possible de consulter les données brutes, par exercices et par d
 - Système de connexion/inscription;
 - Création d'un générateur de formulaire pour un utilisateur connecté;
 - Pouvoir créer un programme;
-- Pouvoir faire les actions CRUD sur un programme;
 - Pouvoir insérer des valeurs dans un programme et les enregistrer;
 - Pouvoir visualiser les données brutes.
 
 
 #### Objectifs secondaires
 
+- Pouvoir faire les actions CRUD sur un programme;
 - Pouvoir créer des graphiques à partir des données brutes, éventuellement pouvoir les exporter en fichier images.
